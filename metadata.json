@@ -1,0 +1,6 @@
+{
+  "name": "Daily Job Tracker",
+  "description": "Streamlining your daily tasks with logging, simple to-do lists, photo documentation, and visually stunning PDF generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
